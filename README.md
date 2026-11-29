@@ -16,13 +16,16 @@ memakai foundation model lokal lewat **Ollama**.
 ## Struktur
 
 ```
-FoundationModel/                 # root project yang sudah ada sejak awal
+FoundationModel/
 ├── data/input.json              # 57 komentar dan suggested_label yang belum diverifikasi
+├── evaluation/reference_labels.csv # anotasi awal berbantuan AI, perlu review manusia
 ├── prompts/                     # zero_shot.txt, few_shot.txt, dan role_based.txt
-├── results/                     # output batch runner dari anggota nomor 3
-├── docs/                        # MODEL_SELECTION.md dan INTEGRATION_CONTRACT.md
+├── results/                     # output eksperimen, metrik, dan tabel evaluasi
+├── docs/                        # kontrak, pemilihan model, dan laporan evaluasi
 ├── dataset_analysis.txt         # analisis dataset bawaan
 ├── model.py                     # modul inference yang mengembalikan str
+├── run_experiment.py            # batch runner 57 komentar x 3 prompt
+├── evaluate_results.py          # perhitungan latency, error, dan kualitas output
 ├── requirements.txt
 └── .gitignore
 ```
@@ -44,24 +47,35 @@ python model.py
 python model.py --index 4 --prompt few_shot.txt --model qwen2.5:3b
 ```
 
-## Pemakaian dari batch runner
+Di macOS/Linux, aktivasi environment memakai `source .venv/bin/activate`.
 
-```python
-from model import generate_response
+## Menjalankan eksperimen dan evaluasi
 
-response = generate_response(
-    query=comment["query"],
-    prompt=prompt_template,        # template dengan placeholder {query}
-    temperature=0.2,
-    top_k=40,
-    top_p=0.9,
-    max_new_tokens=256,
-)
-result = json.loads(response)      # JSON berisi sentiment dan reason
+```bash
+# Smoke test tiga prompt pada satu komentar
+python run_experiment.py --limit 1 --output results/smoke_output.json
+
+# Eksperimen penuh: 171 inferensi; checkpoint disimpan setiap item
+python run_experiment.py
+
+# Melanjutkan checkpoint yang terputus dan mencoba ulang record error
+python run_experiment.py --resume
+
+# Menghitung seluruh metrik setelah eksperimen selesai
+python evaluate_results.py
 ```
 
+Output utama adalah `results/output.json` dengan latency pada field `latency_sec`.
+Runner juga menghasilkan `results/results_<prompt>.csv`. File `results/summary.json`
+berisi metrik per prompt dan `results/evaluation.csv` berisi penilaian per item.
+Runner menyertakan warm-up model secara default; gunakan `--no-warmup` hanya jika
+pemanasan memang tidak diperlukan.
+
 Detail kontrak dan penanganan error ada di `docs/INTEGRATION_CONTRACT.md`,
-sedangkan justifikasi model dan parameter ada di `docs/MODEL_SELECTION.md`.
+justifikasi model dan parameter ada di `docs/MODEL_SELECTION.md`, sedangkan hasil
+eksperimen dibahas di `docs/EVALUATION.md`. Label `suggested_label` bukan ground truth;
+perbandingan dengannya hanya merupakan agreement. Label referensi terpisah juga masih
+memerlukan review manusia sebelum metrik kualitas diperlakukan sebagai hasil final.
 
 ## Konfigurasi lewat environment variable
 

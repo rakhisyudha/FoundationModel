@@ -1,0 +1,252 @@
+﻿id,prompt_type,query,response,sentiment,reason,status,error,latency_sec,suggested_label,model,temperature,top_k,top_p,max_new_tokens,timestamp
+1,zero_shot,"Prabowo selama ini pura pura bodoh, aslinya sekarang muncul ❤","{
+    ""sentiment"": ""negative"",
+    ""reason"": ""Komentar ini mengandung unsur negatif dengan mengkritik Prabowo sebagai 'pura-pura bodoh'. Pemberian simbol ❤ pada akhir komentar juga bisa diinterpretasikan sebagai menggambarkan Prabowo sebagai 'sekarang muncul', yang bisa diartikan sebagai tidak relevan atau tidak penting. Ini menunjukkan kekecewaan atau kekecewaan terhadap Prabowo.""
+}",negative,"Komentar ini mengandung unsur negatif dengan mengkritik Prabowo sebagai 'pura-pura bodoh'. Pemberian simbol ❤ pada akhir komentar juga bisa diinterpretasikan sebagai menggambarkan Prabowo sebagai 'sekarang muncul', yang bisa diartikan sebagai tidak relevan atau tidak penting. Ini menunjukkan kekecewaan atau kekecewaan terhadap Prabowo.",ok,,2.037,positive,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:19:57
+2,zero_shot,"Kami semua menunggu gebrakan Bapak, semoga Tuhan memberikan kesehatan dan taufiknya","{
+    ""sentiment"": ""positive"",
+    ""reason"": ""Komentar ini menunjukkan harapan positif dan dukungan kepada seseorang (yang disebut Bapak), yang diharapkan dapat memberikan gebrakan atau inovasi. Kata 'semoga' menunjukkan doa dan harapan baik, yang merupakan elemen positif dalam komentar ini.""
+}",positive,"Komentar ini menunjukkan harapan positif dan dukungan kepada seseorang (yang disebut Bapak), yang diharapkan dapat memberikan gebrakan atau inovasi. Kata 'semoga' menunjukkan doa dan harapan baik, yang merupakan elemen positif dalam komentar ini.",ok,,1.604,positive,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:19:59
+3,zero_shot,"Sudah 4 kali saya milih pak Prabowo, semoga pak Prabowo bisa menjadikan Indonesia makmur sejahtera negara bisa maju.","{
+    ""sentiment"": ""positive"",
+    ""reason"": ""Komentar tersebut menunjukkan dukungan kepada Pak Prabowo dan harapan untuk Indonesia yang maju dan makmur. Walaupun tidak secara langsung mengungkapkan kepuasan atau kebahagiaan, komentar ini tetap positif karena menunjukkan dukungan dan harapan positif terhadap pilihan tersebut.""
+}",positive,"Komentar tersebut menunjukkan dukungan kepada Pak Prabowo dan harapan untuk Indonesia yang maju dan makmur. Walaupun tidak secara langsung mengungkapkan kepuasan atau kebahagiaan, komentar ini tetap positif karena menunjukkan dukungan dan harapan positif terhadap pilihan tersebut.",ok,,1.659,positive,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:20:01
+4,zero_shot,Lanjutkan 2 periode pak Prabowo...kami seluruh rakyat indonesia mendukungmu selama semua kebijakan pak presiden pro rakyat kecil...dan hukum mati Listyo Sigit yg merupakan pengkhianat bangsa...,"{
+    ""sentiment"": ""negative"",
+    ""reason"": ""Komentar tersebut mengandung pesan negatif terhadap Listyo Sigit, yang disebut pengkhianat bangsa. Selain itu, pesan dukungan kepada Pak Prabowo juga mengandung unsur negatif terhadap Pak Presiden. Komentar ini juga menunjukkan ketidaksetiaan terhadap kebijakan Pak Presiden yang disebut pro rakyat kecil.""
+}",negative,"Komentar tersebut mengandung pesan negatif terhadap Listyo Sigit, yang disebut pengkhianat bangsa. Selain itu, pesan dukungan kepada Pak Prabowo juga mengandung unsur negatif terhadap Pak Presiden. Komentar ini juga menunjukkan ketidaksetiaan terhadap kebijakan Pak Presiden yang disebut pro rakyat kecil.",ok,,2.009,negative,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:20:02
+5,zero_shot,Bersihkan pak mereka yang korup itu bpak ikhlas untuk memimpin negeri Indonesia inj,"{
+    ""sentiment"": ""negative"",
+    ""reason"": ""Komentar tersebut mengandung unsur kritik terhadap pemerintah dan oposisi, yang dapat dianggap negatif. Pemberian label 'ikhlas' kepada seorang pemimpin juga bisa diinterpretasikan sebagai kritik terhadap integritas atau kebijaksanaan dalam memimpin.""
+}",negative,"Komentar tersebut mengandung unsur kritik terhadap pemerintah dan oposisi, yang dapat dianggap negatif. Pemberian label 'ikhlas' kepada seorang pemimpin juga bisa diinterpretasikan sebagai kritik terhadap integritas atau kebijaksanaan dalam memimpin.",ok,,1.633,negative,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:20:04
+6,zero_shot,"Bangga dengan bapak presiden,","{
+    ""sentiment"": ""positive"",
+    ""reason"": ""Komentar tersebut menunjukkan kebanggaan terhadap presiden, yang merupakan emosi positif.""
+}",positive,"Komentar tersebut menunjukkan kebanggaan terhadap presiden, yang merupakan emosi positif.",ok,,0.751,positive,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:20:06
+7,zero_shot,the real presiden  bravo,"{
+    ""sentiment"": ""positive"",
+    ""reason"": ""Komentar tersebut menggunakan kata 'bravo', yang secara umum merujuk pada penghargaan atau pengakuan positif. Ini menunjukkan bahwa pengguna menghargai atau setuju dengan sesuatu yang disebutkan sebelumnya mengenai 'presiden'.""
+}",positive,"Komentar tersebut menggunakan kata 'bravo', yang secara umum merujuk pada penghargaan atau pengakuan positif. Ini menunjukkan bahwa pengguna menghargai atau setuju dengan sesuatu yang disebutkan sebelumnya mengenai 'presiden'.",ok,,1.413,positive,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:20:07
+8,zero_shot,SEMOGA TAHUN INI GILIRAN JAWA TIMUR YG DI OBOK2 WABIL KHUSUS SURABAYA,"{
+    ""sentiment"": ""neutral"",
+    ""reason"": ""Komentar ini tidak memiliki emosi positif atau negatif yang jelas. Ia hanya menyatakan harapan bahwa tahun ini Jawa Timur akan menjadi provinsi yang diundi secara langsung. Ini tidak menunjukkan kegembiraan atau kekecewaan, sehingga dapat dikategorikan sebagai neutral.""
+}",neutral,"Komentar ini tidak memiliki emosi positif atau negatif yang jelas. Ia hanya menyatakan harapan bahwa tahun ini Jawa Timur akan menjadi provinsi yang diundi secara langsung. Ini tidak menunjukkan kegembiraan atau kekecewaan, sehingga dapat dikategorikan sebagai neutral.",ok,,1.604,positive,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:20:08
+9,zero_shot,"Negara yang indah masyarakat yang taat,tapi pejabatnya yang bejat","{
+    ""sentiment"": ""negative"",
+    ""reason"": ""Komentar ini mengandung elemen negatif, terutama pada kata 'bejat' yang digunakan untuk merujuk pada pejabat. Meskipun komentar mengacu pada beberapa aspek positif seperti negara yang indah dan masyarakat yang taat, elemen negatif yang kuat pada pejabat membuat keseluruhan sentimen komentar menjadi negatif.""
+}",negative,"Komentar ini mengandung elemen negatif, terutama pada kata 'bejat' yang digunakan untuk merujuk pada pejabat. Meskipun komentar mengacu pada beberapa aspek positif seperti negara yang indah dan masyarakat yang taat, elemen negatif yang kuat pada pejabat membuat keseluruhan sentimen komentar menjadi negatif.",ok,,1.844,negative,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:20:10
+10,zero_shot,Babat semua pak president❤,"{
+    ""sentiment"": ""positive"",
+    ""reason"": ""Komentar tersebut menggunakan simbol cinta ❤ setelah ucapan 'Babat semua pak president', yang menunjukkan bahwa pengguna memiliki perasaan positif terhadap pernyataan tersebut. Ucapan 'pak president' juga menunjukkan hormat dan penghargaan terhadap presiden, yang juga berkontribusi pada sentimen positif.""
+}",positive,"Komentar tersebut menggunakan simbol cinta ❤ setelah ucapan 'Babat semua pak president', yang menunjukkan bahwa pengguna memiliki perasaan positif terhadap pernyataan tersebut. Ucapan 'pak president' juga menunjukkan hormat dan penghargaan terhadap presiden, yang juga berkontribusi pada sentimen positif.",ok,,1.712,positive,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:20:12
+11,zero_shot,Misi pertahanan pangan di Indonesia,"{
+    ""sentiment"": ""neutral"",
+    ""reason"": ""Komentar tersebut adalah tentang topik pangan di Indonesia dan pertahanan pangan, yang merupakan isu yang penting. Namun, komentar tidak memiliki emosi positif atau negatif yang jelas. Ini lebih seperti sebuah pernyataan atau topik, bukan komentar yang memuat emosi atau pendapat.""
+}",neutral,"Komentar tersebut adalah tentang topik pangan di Indonesia dan pertahanan pangan, yang merupakan isu yang penting. Namun, komentar tidak memiliki emosi positif atau negatif yang jelas. Ini lebih seperti sebuah pernyataan atau topik, bukan komentar yang memuat emosi atau pendapat.",ok,,1.555,neutral,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:20:13
+12,zero_shot,"NEGARA MAU MAJU SEJAHTERA ITU DI LIHAT DARI WARGA NEGARANYA YG SWASTA
+
+JIKA RAKYAT KAUM SWASTA EKONOMI NYA LEMAH NEGARA JUGA LEMAH 
+
+DAN PRESIDEN NYA SIAP2 KELUAR DARI ISTANA NEGARA","{
+    ""sentiment"": ""negative"",
+    ""reason"": ""Komentar ini mengandung pesan negatif tentang kemajuan negara dan peran rakyat dalam mengukur kemajuan tersebut. Kata 'swasta' dalam konteks ini seringkup negatif, menggambarkan rakyat yang tidak berperan aktif atau tidak membangun negara. Pemerintah dan Presiden dianggap tidak siap untuk keluar dari istana jika ekonomi negara lemah. Ini menunjukkan kekecewaan dan ketidakpuasan terhadap situasi saat ini.""
+}",negative,"Komentar ini mengandung pesan negatif tentang kemajuan negara dan peran rakyat dalam mengukur kemajuan tersebut. Kata 'swasta' dalam konteks ini seringkup negatif, menggambarkan rakyat yang tidak berperan aktif atau tidak membangun negara. Pemerintah dan Presiden dianggap tidak siap untuk keluar dari istana jika ekonomi negara lemah. Ini menunjukkan kekecewaan dan ketidakpuasan terhadap situasi saat ini.",ok,,2.563,negative,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:20:15
+13,zero_shot,"Mantap lanjutkan pak Prabowo smoga semakin berwibawa dgn tetap di Jalan Lurus. Semoga ditaati oleh jajaran pejabat, aparat, ulama kyai, ulama kampus/intelektual/ilmuwan kampus, pengusaha, dan rakyat. Sungguh pangkal/penyebab korupsi adalah karena hati tidak bersih, yg ditandai dengan hati mencintai scara berlebihan pada harta-tahta/nafsu dunia, hingga nafsu bercokol menguasai hati dan bertahta menjadi tuhan berhala. ""Sudahkah kamu melihat orang yang menjadikan hawa nafsu/keinginannya sebagai tuhannya? Apakah kamu akan menjadi pelindungnya?"" (QS. Al-Furqan : 43)
+“Janganlah engkau mengikuti hawa nafsu karena ia akan memelukmu dari jalan Allah.” (QS. Shad : 26) “Maka pernahkah kamu melihat orang yang menjadikan hawa nafsunya sebagai tuhannya dan Allah mengijinkan sesat berdasarkan pengetahuan-Nya, serta mengunci pendengaran dan jantung dan meletakkan penutup atas penglihatannya? Maka siapa yang dapat memberikan petunjuk setelah Allah? Tidakkah kamu mengambil pelajaran?” (QS. Al-Jatsiyah : 23) 
+“Cinta dunia adalah biang/pangkal semua kesalahan.” (HR Baihaqi). 
+Nabi Muhammad bersabda, “Sesungguhnya setiap umat itu ada fitnahnya, dan fitnah umatku adalah harta.” (HR Tirmidzi) 
+Nabi Isa putra Maryam bersabda: “Cinta dunia adalah pangkal segala kesalahan, dan pada harta karun terdapat penyakit yang sangat banyak.” - Beliau ditanya: “Wahai roh (ciptaan) Allah, apa penyakit-penyakitnya?” - Beliau menjawab: “Tidak ditunaikan haknya.” - Mereka bertanya lagi: “Jika haknya sudah ditunaikan?” - Beliau menjawab: “Tidak selamat dari kecewanya dan menyombongkannya.” - Mereka bertanya kembali: “Jika selamat dari bangga dan sombong?” - Beliau menjawab: “Memperindah dan mempermegahnya akan menyibukkan diri dari zikrullah (mengingat Allah). Abu Nu'aim al Ashbahani dalam Hilyatul Auliya 6/388 no. 9484) 
+Nabi Muhammad bersabda, ""Umatku akan selalu dalam kebaikan selama tidak muncul cinta dunia kepada para ulama fasik, qari yang bodoh, dan para penguasa. Bila hal itu telah muncul, aku khawatir Allah akan menyiksa mereka secara menyeluruh. (HR Ad Dailami ). 
+Nabi Muhammad bersabda, “Barang siapa yang menjadikan akhirat sebagai tujuan, Allah memberikan kekayaan di dalam hatinya, mengumpulkan semua usahanya, dan dia akan dihampiri dunia meskipun dia enggan. Dan barang siapa yang menjadikan dunia sebagai tujuan, Allah menjadikan kefakiran di depan matanya dan menceraiberaikan usahanya dan tidak memperlihatkan dunia kepadanya, kecuali yang sudah ditakdirkannya.” (HR At Turmudzi). 
+Mari semua niat dibersihkan dng tetap di koridor Jalan Lurus/Shirothol Mustaqim, agar selamat dunia hingga akherat.","{
+    ""sentiment"": ""positive"",
+    ""reason"": ""Komentar ini mengandung pesan-pesan positif tentang kebersihan hati, keberagaman jajaran yang ditunjuk, dan peringatan tentang cinta dunia. Meskipun mengutip ayat-ayat Al-Quran, pesan utamanya adalah untuk tetap berada di jalur yang benar dan menjaga kebersihan hati, yang dianggap sangat positif dalam konteks komentar ini.""
+}",positive,"Komentar ini mengandung pesan-pesan positif tentang kebersihan hati, keberagaman jajaran yang ditunjuk, dan peringatan tentang cinta dunia. Meskipun mengutip ayat-ayat Al-Quran, pesan utamanya adalah untuk tetap berada di jalur yang benar dan menjaga kebersihan hati, yang dianggap sangat positif dalam konteks komentar ini.",ok,,3.551,neutral,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:20:17
+14,zero_shot,Prabowo seumur hidup presiden,"{
+    ""sentiment"": ""negative"",
+    ""reason"": ""Komentar ini menunjukkan kesalahpahaman atau kesombongan terhadap Prabowo Subianto sebagai presiden. Kata 'seumur hidup' dalam konteks ini dianggap negatif, mengindikasikan bahwa seseorang berpikir Prabowo tidak akan bisa menjadi presiden selama hidupnya, yang dianggap tidak masuk akal dan menunjukkan sikap negatif atau tidak setuju terhadap Prabowo.""
+}",negative,"Komentar ini menunjukkan kesalahpahaman atau kesombongan terhadap Prabowo Subianto sebagai presiden. Kata 'seumur hidup' dalam konteks ini dianggap negatif, mengindikasikan bahwa seseorang berpikir Prabowo tidak akan bisa menjadi presiden selama hidupnya, yang dianggap tidak masuk akal dan menunjukkan sikap negatif atau tidak setuju terhadap Prabowo.",ok,,2.138,positive,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:20:21
+15,zero_shot,Ratakan pak,"{
+    ""sentiment"": ""neutral"",
+    ""reason"": ""Komentar hanya mengungkapkan keinginan untuk sesuatu diatur atau diatur dengan lebih baik, tanpa menunjukkan emosi positif atau negatif yang jelas. Ini bisa dianggap sebagai permintaan atau saran, bukan pernyataan emosi yang kuat.""
+}",neutral,"Komentar hanya mengungkapkan keinginan untuk sesuatu diatur atau diatur dengan lebih baik, tanpa menunjukkan emosi positif atau negatif yang jelas. Ini bisa dianggap sebagai permintaan atau saran, bukan pernyataan emosi yang kuat.",ok,,1.463,negative,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:20:23
+16,zero_shot,"Di pemerintahan terjadi pembiaran itulah sumber masalahnya, apapun pembiaran akan menjadi masalah besar layaknya bom waktu .","{
+    ""sentiment"": ""negative"",
+    ""reason"": ""Komentar ini menggunakan kata-kata seperti 'pembiaran' dan 'masalah besar' yang menunjukkan kekesalan dan kekecewaan. Peribahasa 'bom waktu' juga digunakan untuk menggambarkan masalah yang sangat serius dan tidak dapat dihindari. Seluruh komentar menunjukkan sikap negatif terhadap pemerintahan.""
+}",negative,Komentar ini menggunakan kata-kata seperti 'pembiaran' dan 'masalah besar' yang menunjukkan kekesalan dan kekecewaan. Peribahasa 'bom waktu' juga digunakan untuk menggambarkan masalah yang sangat serius dan tidak dapat dihindari. Seluruh komentar menunjukkan sikap negatif terhadap pemerintahan.,ok,,1.89,negative,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:20:25
+17,zero_shot,"Solusi agar rakyat makmur damai sejahtera yaitu memperbanyak kekayaan negara mengandakan produksi industri
+Simpel tak muter muter","{
+    ""sentiment"": ""neutral"",
+    ""reason"": ""Komentar tersebut tidak menunjukkan emosi yang jelas positif atau negatif. Ia lebih berfokus pada saran untuk meningkatkan kekayaan negara melalui produksi industri, yang bisa dianggap positif, tetapi juga mengandung simpel dan tidak muter-muter, yang bisa dianggap neutral. Tanpa konteks lebih lanjut, tidak ada indikasi yang jelas apakah komentar tersebut positif atau negatif secara keseluruhan.""
+}",neutral,"Komentar tersebut tidak menunjukkan emosi yang jelas positif atau negatif. Ia lebih berfokus pada saran untuk meningkatkan kekayaan negara melalui produksi industri, yang bisa dianggap positif, tetapi juga mengandung simpel dan tidak muter-muter, yang bisa dianggap neutral. Tanpa konteks lebih lanjut, tidak ada indikasi yang jelas apakah komentar tersebut positif atau negatif secara keseluruhan.",ok,,2.298,positive,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:20:27
+18,zero_shot,Enak,"{
+    ""sentiment"": ""positive"",
+    ""reason"": ""Komentar 'Enak' secara keseluruhan memiliki makna positif, menggambarkan kepuasan atau kegembiraan yang dirasakan.""
+}",positive,"Komentar 'Enak' secara keseluruhan memiliki makna positif, menggambarkan kepuasan atau kegembiraan yang dirasakan.",ok,,0.944,positive,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:20:29
+19,zero_shot,PRABOWO  SEDANG MEMBERIKAN KODE,"{
+    ""sentiment"": ""neutral"",
+    ""reason"": ""Komentar ini hanya menyebutkan bahwa Prabowo sedang memberikan kode. Tanpa konteks lebih lanjut atau perbandingan, komentar ini tidak menunjukkan sentimen positif atau negatif secara jelas. Ini bisa dianggap sebagai informasi atau fakta tanpa emosi yang terkait.""
+}",neutral,"Komentar ini hanya menyebutkan bahwa Prabowo sedang memberikan kode. Tanpa konteks lebih lanjut atau perbandingan, komentar ini tidak menunjukkan sentimen positif atau negatif secara jelas. Ini bisa dianggap sebagai informasi atau fakta tanpa emosi yang terkait.",ok,,1.619,negative,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:20:30
+20,zero_shot,Ya Allah berikan ke sehatan persiden prabowo,"{
+    ""sentiment"": ""negative"",
+    ""reason"": ""Komentar ini mengandung kekecewaan dan kekecewaan terhadap persiden Prabowo, yang disampaikan dalam bentuk doa. Ini menunjukkan bahwa pengguna tidak puas dengan situasi saat ini dan meminta Tuhan untuk mengubahnya. Dalam konteks negatif ini, komentar ini dapat diklasifikasikan sebagai negatif.""
+}",negative,"Komentar ini mengandung kekecewaan dan kekecewaan terhadap persiden Prabowo, yang disampaikan dalam bentuk doa. Ini menunjukkan bahwa pengguna tidak puas dengan situasi saat ini dan meminta Tuhan untuk mengubahnya. Dalam konteks negatif ini, komentar ini dapat diklasifikasikan sebagai negatif.",ok,,1.813,positive,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:20:31
+21,zero_shot,Sejak kapan dia bodoh 😂,"{
+    ""sentiment"": ""negative"",
+    ""reason"": ""Komentar menggunakan tanda tanya aneh (😂) untuk menunjukkan humor, tetapi pesan keseluruhan komentar adalah negatif karena mengkritik atau mengejek seseorang dengan mengatakan mereka 'bodoh'.""
+}",negative,"Komentar menggunakan tanda tanya aneh (😂) untuk menunjukkan humor, tetapi pesan keseluruhan komentar adalah negatif karena mengkritik atau mengejek seseorang dengan mengatakan mereka 'bodoh'.",ok,,1.293,negative,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:20:33
+22,zero_shot,​ @tegarfairuzzen1263 setuju orang bodoh mana Mukin hebat di Kopasus dan lain² ada kalanya orang pintar pura² bodoh biar apa hanya dia yang tau sdm rendah mana paham,"{
+    ""sentiment"": ""neutral"",
+    ""reason"": ""Komentar tersebut mengandung beberapa pendapat dan analisis, tetapi tidak menunjukkan emosi yang jelas positif atau negatif. Komentar ini lebih berfokus pada perbandingan antara orang-orang dan tidak memiliki klausa yang jelas mengungkapkan kegembiraan atau kekecewaan. Jadi, tidak dapat diklasifikasikan sebagai positif atau negatif secara mutlak.""
+}",neutral,"Komentar tersebut mengandung beberapa pendapat dan analisis, tetapi tidak menunjukkan emosi yang jelas positif atau negatif. Komentar ini lebih berfokus pada perbandingan antara orang-orang dan tidak memiliki klausa yang jelas mengungkapkan kegembiraan atau kekecewaan. Jadi, tidak dapat diklasifikasikan sebagai positif atau negatif secara mutlak.",ok,,2.052,negative,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:20:35
+23,zero_shot,"​ @tegarfairuzzen1263  dia terikat korupsi 1,700 triliun yg bicara itu Tersangka Tim sukses Prabowo , 
+
+Yg terlibat Prabowo , Sri Mulyani dan Sudaryono","{
+    ""sentiment"": ""negative"",
+    ""reason"": ""Komentar ini mengkritik dan menyoroti kasus korupsi yang melibatkan Prabowo Subianto, Sri Mulyani, dan Sudaryono. Bahasa dan konteks komentar menunjukkan ketidaksetiaan dan kekecewaan terhadap kasus tersebut, yang secara umum dianggap negatif.""
+}",negative,"Komentar ini mengkritik dan menyoroti kasus korupsi yang melibatkan Prabowo Subianto, Sri Mulyani, dan Sudaryono. Bahasa dan konteks komentar menunjukkan ketidaksetiaan dan kekecewaan terhadap kasus tersebut, yang secara umum dianggap negatif.",ok,,1.734,negative,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:20:37
+24,zero_shot,"TEDDY!!! TOLONG AKUUU!!!
+(PECUT!)
+TOLOOOOONG!!!","{
+    ""sentiment"": ""positive"",
+    ""reason"": ""Komentar tersebut menggunakan tanda baca ekspresi seperti 'TEDDY', 'TOLONG', dan 'PECUT' yang menunjukkan emosi positif dan keinginan untuk dihubungi atau dibantu. Pengguna juga menggunakan tanda baca ekspresi 'TOLOOOOONG!!!', yang menunjukkan keinginan untuk dihubungi dengan intensitas tinggi, menandakan emosi positif dan antusiasme.""
+}",positive,"Komentar tersebut menggunakan tanda baca ekspresi seperti 'TEDDY', 'TOLONG', dan 'PECUT' yang menunjukkan emosi positif dan keinginan untuk dihubungi atau dibantu. Pengguna juga menggunakan tanda baca ekspresi 'TOLOOOOONG!!!', yang menunjukkan keinginan untuk dihubungi dengan intensitas tinggi, menandakan emosi positif dan antusiasme.",ok,,2.075,negative,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:20:38
+25,zero_shot,aamiin,"{
+    ""sentiment"": ""neutral"",
+    ""reason"": ""Komentar 'aamiin' hanya mengungkapkan kata bismillah atau doa awal dalam beberapa agama, yang tidak memiliki makna sentimen positif atau negatif secara keseluruhan.""
+}",neutral,"Komentar 'aamiin' hanya mengungkapkan kata bismillah atau doa awal dalam beberapa agama, yang tidak memiliki makna sentimen positif atau negatif secara keseluruhan.",ok,,1.146,positive,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:20:40
+26,zero_shot,"Nggak.
+Umurnya udah 75 thn, siap2 aja","{
+    ""sentiment"": ""neutral"",
+    ""reason"": ""Komentar ini tidak menunjukkan emosi positif atau negatif yang jelas. Ia hanya menyampaikan informasi bahwa seseorang telah berusia 75 tahun dan itu sudah waktunya siap. Tidak ada kata-kata yang menunjukkan kegembiraan, kekecewaan, atau emosi lain yang kuat.""
+}",neutral,"Komentar ini tidak menunjukkan emosi positif atau negatif yang jelas. Ia hanya menyampaikan informasi bahwa seseorang telah berusia 75 tahun dan itu sudah waktunya siap. Tidak ada kata-kata yang menunjukkan kegembiraan, kekecewaan, atau emosi lain yang kuat.",ok,,1.771,neutral,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:20:42
+27,zero_shot,"Habisi termul pki koruptor, judol, narkoba.. Bravo jendral","{
+    ""sentiment"": ""positive"",
+    ""reason"": ""Peribahasa 'Habisi termul pki koruptor' menunjukkan dukungan terhadap pihak yang bersih dan anti korupsi. Kata 'Bravo jendral' adalah ungkapan yang digunakan untuk menghargai dan mengapresiasi, yang menunjukkan sikap positif terhadap jendral tersebut.""
+}",positive,"Peribahasa 'Habisi termul pki koruptor' menunjukkan dukungan terhadap pihak yang bersih dan anti korupsi. Kata 'Bravo jendral' adalah ungkapan yang digunakan untuk menghargai dan mengapresiasi, yang menunjukkan sikap positif terhadap jendral tersebut.",ok,,1.719,negative,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:20:43
+28,zero_shot,"BPK Auditor harus kerja bener, Polri dan Jaksa harus bener . Saat ini terlihat dipusat sudah bagus kapolri dan kejagung dipusat. Tapi didaerah masih banyak permainan. ASN korup ASN biasa, Kabid, Kadis banyak yg korupsi banyak harta, korupsi buat umroh ber x x, aset mobil mewah banyak tapi ndak kemonitor. Kena kasus dipengadilan lolos karena jaksanya main2 sama hakim.
+
+Tlg dicek kabid dishub,  pegawai disperindag  lama yg pindah kabid dijember ada oknum kabid lolos terus.","{
+    ""sentiment"": ""negative"",
+    ""reason"": ""Komentar ini mengandung banyak isu negatif, mulai dari isu korupsi yang melibatkan ASN dan oknum aparatur, hingga adanya permainan dalam pengadilan. Meskipun ada beberapa poin positif seperti kenaikan kualitas pemerintahan di pusat, tetapi keseluruhan komentar lebih dominan mengandung isu negatif.""
+}",negative,"Komentar ini mengandung banyak isu negatif, mulai dari isu korupsi yang melibatkan ASN dan oknum aparatur, hingga adanya permainan dalam pengadilan. Meskipun ada beberapa poin positif seperti kenaikan kualitas pemerintahan di pusat, tetapi keseluruhan komentar lebih dominan mengandung isu negatif.",ok,,2.114,negative,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:20:45
+29,zero_shot,Benar kata gusdur,"{
+    ""sentiment"": ""neutral"",
+    ""reason"": ""Komentar 'Benar kata gusdur' terkesan sebagai pernyataan fakta atau konfirmasi atas sesuatu yang telah dikatakan sebelumnya. Tanpa konteks yang lebih luas, komentar ini tidak menunjukkan emosi positif atau negatif secara jelas. Jadi, sentimen komentar ini dapat diklasifikasikan sebagai neutral.""
+}",neutral,"Komentar 'Benar kata gusdur' terkesan sebagai pernyataan fakta atau konfirmasi atas sesuatu yang telah dikatakan sebelumnya. Tanpa konteks yang lebih luas, komentar ini tidak menunjukkan emosi positif atau negatif secara jelas. Jadi, sentimen komentar ini dapat diklasifikasikan sebagai neutral.",ok,,1.775,positive,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:20:47
+30,zero_shot,SAYA YAKIN KIM JOUNGNYA INDONESIA YAITU PRESIDEN PRABOWO ❤❤❤❤SIKAT KORUPTOR,"{
+    ""sentiment"": ""negative"",
+    ""reason"": ""Komentar tersebut mengandung unsur kebencian dan tidak menyenangkan. Pengguna mengejek dan mengkritik Prabowo Subianto dengan cara yang tidak sopan dan mengandung unsur kebencian. Pemberian tanda cinta berlebihan pada Prabowo juga dapat dianggap sebagai komentar yang tidak netral.""
+}",negative,Komentar tersebut mengandung unsur kebencian dan tidak menyenangkan. Pengguna mengejek dan mengkritik Prabowo Subianto dengan cara yang tidak sopan dan mengandung unsur kebencian. Pemberian tanda cinta berlebihan pada Prabowo juga dapat dianggap sebagai komentar yang tidak netral.,ok,,1.976,positive,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:20:49
+31,zero_shot,Kok banyak hawa² Buzzer ya?.,"{
+    ""sentiment"": ""neutral"",
+    ""reason"": ""Komentar ini tidak menunjukkan emosi positif atau negatif yang jelas. Ia hanya menyebutkan banyaknya hawa (informasi) dari Buzzer tanpa menambahkan makna atau implikasi emosional terhadap hal tersebut.""
+}",neutral,Komentar ini tidak menunjukkan emosi positif atau negatif yang jelas. Ia hanya menyebutkan banyaknya hawa (informasi) dari Buzzer tanpa menambahkan makna atau implikasi emosional terhadap hal tersebut.,ok,,1.735,negative,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:20:51
+32,zero_shot,Landasan utama pasal 33 -34...luar biasa pak Prabowo ❤👍👍👍,"{
+    ""sentiment"": ""positive"",
+    ""reason"": ""Komentar tersebut menggunakan emotikon yang positif (❤👍👍👍) dan menggunakan kata-kata seperti 'luar biasa' untuk menunjukkan kegembiraan dan dukungan terhadap Pak Prabowo, yang menunjukkan sentimen positif.""
+}",positive,"Komentar tersebut menggunakan emotikon yang positif (❤👍👍👍) dan menggunakan kata-kata seperti 'luar biasa' untuk menunjukkan kegembiraan dan dukungan terhadap Pak Prabowo, yang menunjukkan sentimen positif.",ok,,1.711,positive,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:20:53
+33,zero_shot,Harus lengser,"{
+    ""sentiment"": ""negative"",
+    ""reason"": ""Komentar 'Harus lengser' memiliki makna negatif dalam konteks bahasa Indonesia. Biasanya, kata 'lengser' digunakan untuk menggambarkan seseorang yang tidak dapat dipercaya atau tidak jujur. Ini menunjukkan kekesalan atau kekecewaan, yang merupakan tanda negatif.""
+}",negative,"Komentar 'Harus lengser' memiliki makna negatif dalam konteks bahasa Indonesia. Biasanya, kata 'lengser' digunakan untuk menggambarkan seseorang yang tidak dapat dipercaya atau tidak jujur. Ini menunjukkan kekesalan atau kekecewaan, yang merupakan tanda negatif.",ok,,2.082,negative,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:20:54
+34,zero_shot,"Tolong periksa Juga Prabowo Subianto, Sri Mulyani, Sudaryono terkait korupsi 1,700 terliun","{
+    ""sentiment"": ""negative"",
+    ""reason"": ""Komentar ini menyoroti kasus korupsi yang melibatkan beberapa tokoh penting, yang menunjukkan kekesalan atau kekecewaan terhadap situasi tersebut. Pengguna mengingatkan tentang kasus korupsi yang besar, yang menunjukkan kekesalan terhadap situasi yang dianggap tidak memuaskan atau tidak adil.""
+}",negative,"Komentar ini menyoroti kasus korupsi yang melibatkan beberapa tokoh penting, yang menunjukkan kekesalan atau kekecewaan terhadap situasi tersebut. Pengguna mengingatkan tentang kasus korupsi yang besar, yang menunjukkan kekesalan terhadap situasi yang dianggap tidak memuaskan atau tidak adil.",ok,,2.124,negative,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:20:56
+35,zero_shot,"Itu harus pak Prabowo, saya udah pusing sama Jokowi","{
+    ""sentiment"": ""negative"",
+    ""reason"": ""Komentar tersebut menunjukkan kebingungan dan kekesalan pengguna terhadap pilihan calon presiden, yang dianggap membingungkan. Kata 'pusing' secara implisit menggambarkan perasaan negatif atau tidak nyaman terhadap situasi tersebut.""
+}",negative,"Komentar tersebut menunjukkan kebingungan dan kekesalan pengguna terhadap pilihan calon presiden, yang dianggap membingungkan. Kata 'pusing' secara implisit menggambarkan perasaan negatif atau tidak nyaman terhadap situasi tersebut.",ok,,1.904,negative,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:20:59
+36,zero_shot,The Real Prabowo has come!,"{
+    ""sentiment"": ""positive"",
+    ""reason"": ""Komentar ini menunjukkan kegembiraan atau antusiasme terhadap kembalinya Prabowo, yang biasanya dianggap sebagai tokoh politik yang signifikan. Kata 'has come' mengandung makna positif dalam konteks ini, menunjukkan harapan atau kegembiraan atas kembalinya seseorang yang dianggap penting atau berpengaruh.""
+}",positive,"Komentar ini menunjukkan kegembiraan atau antusiasme terhadap kembalinya Prabowo, yang biasanya dianggap sebagai tokoh politik yang signifikan. Kata 'has come' mengandung makna positif dalam konteks ini, menunjukkan harapan atau kegembiraan atas kembalinya seseorang yang dianggap penting atau berpengaruh.",ok,,2.198,positive,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:21:00
+37,zero_shot,buktikan,"{
+    ""sentiment"": ""negative"",
+    ""reason"": ""Komentar 'buktikan' dalam konteks ini tidak memiliki makna positif atau negatif. Ini hanyalah sebuah perintah atau permintaan bukti tanpa konteks yang lebih luas. Jika kita harus mengklasifikasikannya, maka ini bisa dianggap sebagai komentar yang neutral karena tidak mengandung emosi positif atau negatif.""
+}",negative,"Komentar 'buktikan' dalam konteks ini tidak memiliki makna positif atau negatif. Ini hanyalah sebuah perintah atau permintaan bukti tanpa konteks yang lebih luas. Jika kita harus mengklasifikasikannya, maka ini bisa dianggap sebagai komentar yang neutral karena tidak mengandung emosi positif atau negatif.",ok,,1.864,neutral,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:21:03
+38,zero_shot,Biji 1,"{
+    ""sentiment"": ""neutral"",
+    ""reason"": ""Komentar hanya berisi kata 'Biji 1' tanpa makna atau konteks yang dapat diinterpretasikan sebagai positif atau negatif. Ini menunjukkan bahwa aspek sentimen komentar adalah neutral.""
+}",neutral,Komentar hanya berisi kata 'Biji 1' tanpa makna atau konteks yang dapat diinterpretasikan sebagai positif atau negatif. Ini menunjukkan bahwa aspek sentimen komentar adalah neutral.,ok,,1.168,neutral,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:21:05
+39,zero_shot,"Presiden ngomong doang aja bisanya, pamer duit sitaan korupsi tapi tersangkanya gak ada!! Persis kayak kata dia mau naikin gaji guru, eh tau nya guru di prank ditipu mentah mentah 😂","{
+    ""sentiment"": ""negative"",
+    ""reason"": ""Komentar ini mengandung unsur kekecewaan dan kekecewaan terhadap pernyataan presiden. Ia mengkritik sikap presiden yang hanya berbicara tanpa tindakan nyata dan mengkritik sikap presiden yang tidak bertanggung jawab terhadap korupsi. Puisi dengan ungkapan 'guru di prank ditipu mentah mentah' juga menunjukkan kekecewaan dan kekecewaan. ""
+}",negative,Komentar ini mengandung unsur kekecewaan dan kekecewaan terhadap pernyataan presiden. Ia mengkritik sikap presiden yang hanya berbicara tanpa tindakan nyata dan mengkritik sikap presiden yang tidak bertanggung jawab terhadap korupsi. Puisi dengan ungkapan 'guru di prank ditipu mentah mentah' juga menunjukkan kekecewaan dan kekecewaan. ,ok,,2.347,negative,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:21:06
+40,zero_shot,"Saat senang seperti pasangan yg bulan madu,sekarang berantem karena kepentingan yg sudah tak sejalan,Penegakan hukum hari ini terasa politis yg belum tentu bisa dikatakan demi kepentingan Negara atau rakyat,butuh proses untuk mendapatkan kepercayaan bahwa ini betul betul demi kemaslahatan bangsa,sejarah akan membuktikan nantinya,saat ini saya masih sebagai penonton melihat masalah ini,karena politik itu kalau tidak saling rangkul ya saling mengkebiri","{
+    ""sentiment"": ""neutral"",
+    ""reason"": ""Komentar tersebut mencakup perasaan positif dan negatif dalam konteks politik dan hukum. Meskipun ada perasaan negatif terkait dengan perantem dan kekecewaan terhadap hukum, komentar juga mencakup pemahaman dan penilaian yang lebih objektif tentang situasi. Komentar ini tidak menunjukkan perasaan yang sangat kuat positif atau negatif, sehingga dapat diklasifikasikan sebagai neutral.""
+}",neutral,"Komentar tersebut mencakup perasaan positif dan negatif dalam konteks politik dan hukum. Meskipun ada perasaan negatif terkait dengan perantem dan kekecewaan terhadap hukum, komentar juga mencakup pemahaman dan penilaian yang lebih objektif tentang situasi. Komentar ini tidak menunjukkan perasaan yang sangat kuat positif atau negatif, sehingga dapat diklasifikasikan sebagai neutral.",ok,,2.471,negative,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:21:08
+41,zero_shot,"Bapak tukang parkir Indonesia.. Mulai jaman jooowi sampai jokowo tukangbparkir meraja lela, krn ggl dlm pembangunan ekonomi. Kuburan diparkirin, baksobdorongblewat saja diparkirin, warung sepi saja diparkirin, hancurjualan gara2 parkir  cuma istana negara ga diparkirin krn Bos kangbparkir disana","{
+    ""sentiment"": ""negative"",
+    ""reason"": ""Komentar ini mengandung unsur kekecewaan dan kekecewaan terhadap situasi di Indonesia, terutama dalam hal penggunaan tempat parkir. Kata-kata seperti 'krn ggl dlm pembangunan ekonomi' menunjukkan kekecewaan terhadap penggunaan tempat parkir yang tidak sesuai. Selain itu, pernyataan bahwa 'istana negara ga diparkirin krn Bos kangbparkir disana' menunjukkan kesalahan dan ketidakadilan, yang merupakan elemen negatif dalam komentar ini.""
+}",negative,"Komentar ini mengandung unsur kekecewaan dan kekecewaan terhadap situasi di Indonesia, terutama dalam hal penggunaan tempat parkir. Kata-kata seperti 'krn ggl dlm pembangunan ekonomi' menunjukkan kekecewaan terhadap penggunaan tempat parkir yang tidak sesuai. Selain itu, pernyataan bahwa 'istana negara ga diparkirin krn Bos kangbparkir disana' menunjukkan kesalahan dan ketidakadilan, yang merupakan elemen negatif dalam komentar ini.",ok,,2.92,negative,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:21:11
+42,zero_shot,Mantap semoga indonesia  maju kedepan nya majuterus pak Prabowo,"{
+    ""sentiment"": ""positive"",
+    ""reason"": ""Komentar tersebut menggunakan kata-kata positif seperti 'mantap' dan mengungkapkan harapan positif terhadap Indonesia dan Prabowo. Ini menunjukkan dukungan dan harapan positif terhadap masa depan Indonesia.""
+}",positive,Komentar tersebut menggunakan kata-kata positif seperti 'mantap' dan mengungkapkan harapan positif terhadap Indonesia dan Prabowo. Ini menunjukkan dukungan dan harapan positif terhadap masa depan Indonesia.,ok,,1.281,positive,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:21:13
+43,zero_shot,Persis zamannya pak suharto! Ngeri sekali! Tak sepaham langsung di....... 😂,"{
+    ""sentiment"": ""negative"",
+    ""reason"": ""Komentar tersebut mengandung unsur kekecewan dan ketakutan, ditandai dengan kata 'negeri zamannya pak suharto' yang menunjukkan ketidaksetujuan dan kekecewan terhadap masa lalu. Pula dengan 'negeri tak sepaham langsung di... 😂' yang menunjukkan ketidaksetujuan dan kekecewan terhadap perubahan atau perbedaan dengan masa lalu. Jadi keseluruhan komentar ini mengandung sentimen negatif.""
+}",negative,"Komentar tersebut mengandung unsur kekecewan dan ketakutan, ditandai dengan kata 'negeri zamannya pak suharto' yang menunjukkan ketidaksetujuan dan kekecewan terhadap masa lalu. Pula dengan 'negeri tak sepaham langsung di... 😂' yang menunjukkan ketidaksetujuan dan kekecewan terhadap perubahan atau perbedaan dengan masa lalu. Jadi keseluruhan komentar ini mengandung sentimen negatif.",ok,,2.493,positive,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:21:15
+44,zero_shot,Saya pikir anda jendral hebat yg berani membersikan negara ini dari tikut nyatanya anda cuman pecundang gila kekuasaan dan takut sama dinasti tikus di negara ini 😂,"{
+    ""sentiment"": ""negative"",
+    ""reason"": ""Komentar tersebut mengandung beberapa elemen negatif, seperti merendahkan status dan kepercayaan pada sumber informasi, serta mengkritik sikap dan pandangan. Gaya penulisan yang sok tahu dan mengandung unsur humor kasar juga menambah intensitas negativitas komentar.""
+}",negative,"Komentar tersebut mengandung beberapa elemen negatif, seperti merendahkan status dan kepercayaan pada sumber informasi, serta mengkritik sikap dan pandangan. Gaya penulisan yang sok tahu dan mengandung unsur humor kasar juga menambah intensitas negativitas komentar.",ok,,1.589,negative,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:21:17
+45,zero_shot,Mbg,"{
+    ""sentiment"": ""neutral"",
+    ""reason"": ""Komentar hanya berisi tanda baca dan tidak mengandung makna atau informasi yang dapat diinterpretasikan sebagai positif atau negatif.""
+}",neutral,Komentar hanya berisi tanda baca dan tidak mengandung makna atau informasi yang dapat diinterpretasikan sebagai positif atau negatif.,ok,,0.896,neutral,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:21:19
+46,zero_shot,"Siapapun presidennya pasti di hina
+Apa lagi kebijakan saat ini yg ugal-ugalan","{
+    ""sentiment"": ""negative"",
+    ""reason"": ""Komentar tersebut mengandung pesan negatif tentang presiden dan kebijakan saat ini. Kata 'di hina' menunjukkan kekecewaan dan kekecewaan, sementara 'uga-uga' menunjukkan kekecewaan dan kekecewaan terhadap kebijakan yang dianggap tidak masuk akal atau tidak adil.""
+}",negative,"Komentar tersebut mengandung pesan negatif tentang presiden dan kebijakan saat ini. Kata 'di hina' menunjukkan kekecewaan dan kekecewaan, sementara 'uga-uga' menunjukkan kekecewaan dan kekecewaan terhadap kebijakan yang dianggap tidak masuk akal atau tidak adil.",ok,,1.885,negative,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:21:20
+47,zero_shot,Ini termul pemecah belah..jgn kau memuterkan pkta,"{
+    ""sentiment"": ""negative"",
+    ""reason"": ""Komentar tersebut mengandung unsur negatif melalui penggunaan kata 'pemecah belah' yang merujuk pada seseorang yang memecah belah atau memisahkan, dan 'memuterkan' yang berarti menggiring atau memutar balik. Keduaan ini menunjukkan ketidaksetujuan dan kekesalan terhadap seseorang atau sesuatu.""
+}",negative,"Komentar tersebut mengandung unsur negatif melalui penggunaan kata 'pemecah belah' yang merujuk pada seseorang yang memecah belah atau memisahkan, dan 'memuterkan' yang berarti menggiring atau memutar balik. Keduaan ini menunjukkan ketidaksetujuan dan kekesalan terhadap seseorang atau sesuatu.",ok,,1.945,negative,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:21:22
+48,zero_shot,Paparkan saja kalau rasa ad temuan mu bro kallo ga ada data jadi fitnah,"{
+    ""sentiment"": ""neutral"",
+    ""reason"": ""Komentar ini tidak menunjukkan emosi positif atau negatif yang jelas. Ia lebih seperti sebuah pernyataan atau pertanyaan yang tidak memiliki konteks negatif atau positif yang jelas. Komentar ini juga tampak seperti sebuah respons terhadap sesuatu yang tidak jelas atau tidak spesifik.""
+}",neutral,Komentar ini tidak menunjukkan emosi positif atau negatif yang jelas. Ia lebih seperti sebuah pernyataan atau pertanyaan yang tidak memiliki konteks negatif atau positif yang jelas. Komentar ini juga tampak seperti sebuah respons terhadap sesuatu yang tidak jelas atau tidak spesifik.,ok,,1.648,negative,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:21:24
+49,zero_shot,"Omon2, tukar guling politik😂","{
+    ""sentiment"": ""neutral"",
+    ""reason"": ""Komentar tersebut hanya mengungkapkan perasaan lembut atau tidak senang terhadap situasi politik dengan menggunakan tautan humor. Tidak ada kata-kata yang secara jelas menunjukkan emosi positif atau negatif.""
+}",neutral,Komentar tersebut hanya mengungkapkan perasaan lembut atau tidak senang terhadap situasi politik dengan menggunakan tautan humor. Tidak ada kata-kata yang secara jelas menunjukkan emosi positif atau negatif.,ok,,1.339,neutral,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:21:25
+50,zero_shot,Saya dapat laporan 😂,"{
+    ""sentiment"": ""positive"",
+    ""reason"": ""Komentar mengandung emoji yang menunjukkan kebahagiaan (😂) dan kata 'laporan' yang biasanya merujuk pada suatu hasil atau penyelesaian, yang bisa diartikan sebagai penyelesaian atau penyelesaian masalah, yang biasanya dianggap sebagai sesuatu yang positif.""
+}",positive,"Komentar mengandung emoji yang menunjukkan kebahagiaan (😂) dan kata 'laporan' yang biasanya merujuk pada suatu hasil atau penyelesaian, yang bisa diartikan sebagai penyelesaian atau penyelesaian masalah, yang biasanya dianggap sebagai sesuatu yang positif.",ok,,1.657,neutral,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:21:27
+51,zero_shot,Presiden raja omon2,"{
+    ""sentiment"": ""negative"",
+    ""reason"": ""Komentar tersebut mengandung unsur kecurangan dan tidak etis, yang dapat dianggap sebagai tindakan yang negatif. Kata 'raja' digunakan dalam konteks yang tidak sopan terhadap Presiden, yang merupakan hal yang negatif dalam konteks politik dan sosial.""
+}",negative,"Komentar tersebut mengandung unsur kecurangan dan tidak etis, yang dapat dianggap sebagai tindakan yang negatif. Kata 'raja' digunakan dalam konteks yang tidak sopan terhadap Presiden, yang merupakan hal yang negatif dalam konteks politik dan sosial.",ok,,1.446,negative,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:21:28
+52,zero_shot,🤡🤡🤡🇮🇩👍l🤔😁😂😂🇳🇱,"{
+    ""sentiment"": ""positive"",
+    ""reason"": ""Komentar mengandung emoji seperti 🤡 (gigih), 👍 (suka), dan 🌎 (negara), yang menunjukkan emosi positif. Meskipun ada emoji 😁 (tertawa) dan 😂 (tertawa keras), mereka tidak menimbulkan kesan negatif, dan dominan oleh emoji yang menunjukkan kepuasan atau dukungan.""
+}",positive,"Komentar mengandung emoji seperti 🤡 (gigih), 👍 (suka), dan 🌎 (negara), yang menunjukkan emosi positif. Meskipun ada emoji 😁 (tertawa) dan 😂 (tertawa keras), mereka tidak menimbulkan kesan negatif, dan dominan oleh emoji yang menunjukkan kepuasan atau dukungan.",ok,,1.88,neutral,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:21:30
+53,zero_shot,"Lah...Presiden itu ""BOSS"" sgt wajar bila dia sll minta laporan dari para pembantu2 nya.
+Yg diurus Presiden itu 300 juta jiwa, 17 ribu pulau, 1,9 juta meter persegi luas daratan, jutaan mil luas lautan, ekonomi nasional, keamanan nasional, inflasi secara nasional, hubungan luar negeri dan lain lain !
+Lu hrs paham ini !!!","{
+    ""sentiment"": ""neutral"",
+    ""reason"": ""Komentar ini tidak menunjukkan emosi yang jelas positif atau negatif. Ia berfokus pada penjelasan dan pengertian tentang tugas Presiden, tanpa menunjukkan kegembiraan atau kekecewaan. Ini bisa dianggap sebagai komentar yang objektif dan informatif.""
+}",neutral,"Komentar ini tidak menunjukkan emosi yang jelas positif atau negatif. Ia berfokus pada penjelasan dan pengertian tentang tugas Presiden, tanpa menunjukkan kegembiraan atau kekecewaan. Ini bisa dianggap sebagai komentar yang objektif dan informatif.",ok,,1.769,negative,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:21:32
+54,zero_shot,​ @muhammadrezaarifin5553  masalah boss nya bloon. gampang di kebulin 😂,"{
+    ""sentiment"": ""negative"",
+    ""reason"": ""Komentar tersebut mengandung elemen humor negatif dengan menggunakan tanda tanya riang (😂) setelah kata 'gampang di kebulin'. Ini menunjukkan bahwa pengguna tidak menilai situasi dengan baik dan mengkritik boss yang mudah dibelokkan atau dikecewakan.""
+}",negative,Komentar tersebut mengandung elemen humor negatif dengan menggunakan tanda tanya riang (😂) setelah kata 'gampang di kebulin'. Ini menunjukkan bahwa pengguna tidak menilai situasi dengan baik dan mengkritik boss yang mudah dibelokkan atau dikecewakan.,ok,,1.608,negative,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:21:33
+55,zero_shot,​ @uchihaimron3153 bukankah ente yg sering dikibulin ma video hoax ?,"{
+    ""sentiment"": ""negative"",
+    ""reason"": ""Komentar ini menunjukkan kekecewaan dan kemungkinan kecewa terhadap penggunaan video hoax oleh pengguna lain. Ucapan 'bukankah ente yg sering dikibulin' menunjukkan sikap negatif dan tidak setuju terhadap perilaku tersebut.""
+}",negative,Komentar ini menunjukkan kekecewaan dan kemungkinan kecewa terhadap penggunaan video hoax oleh pengguna lain. Ucapan 'bukankah ente yg sering dikibulin' menunjukkan sikap negatif dan tidak setuju terhadap perilaku tersebut.,ok,,1.524,negative,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:21:35
+56,zero_shot,​ @uchihaimron3153 KLO kau pinter nyalon bupati boz minimal bisa berguna buat masyarakat diwilayahnya mu.,"{
+    ""sentiment"": ""negative"",
+    ""reason"": ""Komentar ini mengandung unsur kritik dan tidak menyenangkan. Penulis komentar menunjukkan kekecewaan atau kekecewaan terhadap kemampuan pemerintah atau seseorang yang dianggap memiliki posisi penting (bupati). Kata 'minimal bisa berguna' menunjukkan harapan yang tidak terpenuhi dan bisa diinterpretasikan sebagai kritik terhadap kemampuan atau kebijakan yang dianggap kurang baik.""
+}",negative,Komentar ini mengandung unsur kritik dan tidak menyenangkan. Penulis komentar menunjukkan kekecewaan atau kekecewaan terhadap kemampuan pemerintah atau seseorang yang dianggap memiliki posisi penting (bupati). Kata 'minimal bisa berguna' menunjukkan harapan yang tidak terpenuhi dan bisa diinterpretasikan sebagai kritik terhadap kemampuan atau kebijakan yang dianggap kurang baik.,ok,,2.308,positive,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:21:37
+57,zero_shot,"​ @Sugiono-z9p minimal kita ga ngebully Presiden, jadi rakyat itu bagaimana caranya kita membantu agar bangsa kita maju.
+Jgn tanyakan apa yg bisa diberikan negara kepada kita, tapi tanyakan apa yang bisa kita berikan pada negara !!","{
+    ""sentiment"": ""neutral"",
+    ""reason"": ""Komentar tersebut tidak menunjukkan emosi yang jelas positif atau negatif. Ia lebih berfokus pada peringatan dan pernyataan umum tentang bagaimana rakyat bisa membantu bangsa maju, tanpa menunjukkan kegembiraan atau kekecewaan yang jelas.""
+}",neutral,"Komentar tersebut tidak menunjukkan emosi yang jelas positif atau negatif. Ia lebih berfokus pada peringatan dan pernyataan umum tentang bagaimana rakyat bisa membantu bangsa maju, tanpa menunjukkan kegembiraan atau kekecewaan yang jelas.",ok,,1.696,neutral,qwen2.5:3b,0.2,40,0.9,256,2026-11-29T22:21:39
