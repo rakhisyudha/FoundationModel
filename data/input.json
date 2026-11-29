@@ -1,0 +1,344 @@
+[
+    {
+        "id": 1,
+        "query": "Prabowo selama ini pura pura bodoh, aslinya sekarang muncul ❤",
+        "ground_truth": "",
+        "suggested_label": "positive"
+    },
+    {
+        "id": 2,
+        "query": "Kami semua menunggu gebrakan Bapak, semoga Tuhan memberikan kesehatan dan taufiknya",
+        "ground_truth": "",
+        "suggested_label": "positive"
+    },
+    {
+        "id": 3,
+        "query": "Sudah 4 kali saya milih pak Prabowo, semoga pak Prabowo bisa menjadikan Indonesia makmur sejahtera negara bisa maju.",
+        "ground_truth": "",
+        "suggested_label": "positive"
+    },
+    {
+        "id": 4,
+        "query": "Lanjutkan 2 periode pak Prabowo...kami seluruh rakyat indonesia mendukungmu selama semua kebijakan pak presiden pro rakyat kecil...dan hukum mati Listyo Sigit yg merupakan pengkhianat bangsa...",
+        "ground_truth": "",
+        "suggested_label": "negative"
+    },
+    {
+        "id": 5,
+        "query": "Bersihkan pak mereka yang korup itu bpak ikhlas untuk memimpin negeri Indonesia inj",
+        "ground_truth": "",
+        "suggested_label": "negative"
+    },
+    {
+        "id": 6,
+        "query": "Bangga dengan bapak presiden,",
+        "ground_truth": "",
+        "suggested_label": "positive"
+    },
+    {
+        "id": 7,
+        "query": "the real presiden  bravo",
+        "ground_truth": "",
+        "suggested_label": "positive"
+    },
+    {
+        "id": 8,
+        "query": "SEMOGA TAHUN INI GILIRAN JAWA TIMUR YG DI OBOK2 WABIL KHUSUS SURABAYA",
+        "ground_truth": "",
+        "suggested_label": "positive"
+    },
+    {
+        "id": 9,
+        "query": "Negara yang indah masyarakat yang taat,tapi pejabatnya yang bejat",
+        "ground_truth": "",
+        "suggested_label": "negative"
+    },
+    {
+        "id": 10,
+        "query": "Babat semua pak president❤",
+        "ground_truth": "",
+        "suggested_label": "positive"
+    },
+    {
+        "id": 11,
+        "query": "Misi pertahanan pangan di Indonesia",
+        "ground_truth": "",
+        "suggested_label": "neutral"
+    },
+    {
+        "id": 12,
+        "query": "NEGARA MAU MAJU SEJAHTERA ITU DI LIHAT DARI WARGA NEGARANYA YG SWASTA\n\nJIKA RAKYAT KAUM SWASTA EKONOMI NYA LEMAH NEGARA JUGA LEMAH \n\nDAN PRESIDEN NYA SIAP2 KELUAR DARI ISTANA NEGARA",
+        "ground_truth": "",
+        "suggested_label": "negative"
+    },
+    {
+        "id": 13,
+        "query": "Mantap lanjutkan pak Prabowo smoga semakin berwibawa dgn tetap di Jalan Lurus. Semoga ditaati oleh jajaran pejabat, aparat, ulama kyai, ulama kampus/intelektual/ilmuwan kampus, pengusaha, dan rakyat. Sungguh pangkal/penyebab korupsi adalah karena hati tidak bersih, yg ditandai dengan hati mencintai scara berlebihan pada harta-tahta/nafsu dunia, hingga nafsu bercokol menguasai hati dan bertahta menjadi tuhan berhala. \"Sudahkah kamu melihat orang yang menjadikan hawa nafsu/keinginannya sebagai tuhannya? Apakah kamu akan menjadi pelindungnya?\" (QS. Al-Furqan : 43)\r\n“Janganlah engkau mengikuti hawa nafsu karena ia akan memelukmu dari jalan Allah.” (QS. Shad : 26) “Maka pernahkah kamu melihat orang yang menjadikan hawa nafsunya sebagai tuhannya dan Allah mengijinkan sesat berdasarkan pengetahuan-Nya, serta mengunci pendengaran dan jantung dan meletakkan penutup atas penglihatannya? Maka siapa yang dapat memberikan petunjuk setelah Allah? Tidakkah kamu mengambil pelajaran?” (QS. Al-Jatsiyah : 23) \r\n“Cinta dunia adalah biang/pangkal semua kesalahan.” (HR Baihaqi). \r\nNabi Muhammad bersabda, “Sesungguhnya setiap umat itu ada fitnahnya, dan fitnah umatku adalah harta.” (HR Tirmidzi) \r\nNabi Isa putra Maryam bersabda: “Cinta dunia adalah pangkal segala kesalahan, dan pada harta karun terdapat penyakit yang sangat banyak.” - Beliau ditanya: “Wahai roh (ciptaan) Allah, apa penyakit-penyakitnya?” - Beliau menjawab: “Tidak ditunaikan haknya.” - Mereka bertanya lagi: “Jika haknya sudah ditunaikan?” - Beliau menjawab: “Tidak selamat dari kecewanya dan menyombongkannya.” - Mereka bertanya kembali: “Jika selamat dari bangga dan sombong?” - Beliau menjawab: “Memperindah dan mempermegahnya akan menyibukkan diri dari zikrullah (mengingat Allah). Abu Nu'aim al Ashbahani dalam Hilyatul Auliya 6/388 no. 9484) \r\nNabi Muhammad bersabda, \"Umatku akan selalu dalam kebaikan selama tidak muncul cinta dunia kepada para ulama fasik, qari yang bodoh, dan para penguasa. Bila hal itu telah muncul, aku khawatir Allah akan menyiksa mereka secara menyeluruh. (HR Ad Dailami ). \r\nNabi Muhammad bersabda, “Barang siapa yang menjadikan akhirat sebagai tujuan, Allah memberikan kekayaan di dalam hatinya, mengumpulkan semua usahanya, dan dia akan dihampiri dunia meskipun dia enggan. Dan barang siapa yang menjadikan dunia sebagai tujuan, Allah menjadikan kefakiran di depan matanya dan menceraiberaikan usahanya dan tidak memperlihatkan dunia kepadanya, kecuali yang sudah ditakdirkannya.” (HR At Turmudzi). \r\nMari semua niat dibersihkan dng tetap di koridor Jalan Lurus/Shirothol Mustaqim, agar selamat dunia hingga akherat.",
+        "ground_truth": "",
+        "suggested_label": "neutral"
+    },
+    {
+        "id": 14,
+        "query": "Prabowo seumur hidup presiden",
+        "ground_truth": "",
+        "suggested_label": "positive"
+    },
+    {
+        "id": 15,
+        "query": "Ratakan pak",
+        "ground_truth": "",
+        "suggested_label": "negative"
+    },
+    {
+        "id": 16,
+        "query": "Di pemerintahan terjadi pembiaran itulah sumber masalahnya, apapun pembiaran akan menjadi masalah besar layaknya bom waktu .",
+        "ground_truth": "",
+        "suggested_label": "negative"
+    },
+    {
+        "id": 17,
+        "query": "Solusi agar rakyat makmur damai sejahtera yaitu memperbanyak kekayaan negara mengandakan produksi industri\nSimpel tak muter muter",
+        "ground_truth": "",
+        "suggested_label": "positive"
+    },
+    {
+        "id": 18,
+        "query": "Enak",
+        "ground_truth": "",
+        "suggested_label": "positive"
+    },
+    {
+        "id": 19,
+        "query": "PRABOWO  SEDANG MEMBERIKAN KODE",
+        "ground_truth": "",
+        "suggested_label": "negative"
+    },
+    {
+        "id": 20,
+        "query": "Ya Allah berikan ke sehatan persiden prabowo",
+        "ground_truth": "",
+        "suggested_label": "positive"
+    },
+    {
+        "id": 21,
+        "query": "Sejak kapan dia bodoh 😂",
+        "ground_truth": "",
+        "suggested_label": "negative"
+    },
+    {
+        "id": 22,
+        "query": "​ @tegarfairuzzen1263 setuju orang bodoh mana Mukin hebat di Kopasus dan lain² ada kalanya orang pintar pura² bodoh biar apa hanya dia yang tau sdm rendah mana paham",
+        "ground_truth": "",
+        "suggested_label": "negative"
+    },
+    {
+        "id": 23,
+        "query": "​ @tegarfairuzzen1263  dia terikat korupsi 1,700 triliun yg bicara itu Tersangka Tim sukses Prabowo , \n\nYg terlibat Prabowo , Sri Mulyani dan Sudaryono",
+        "ground_truth": "",
+        "suggested_label": "negative"
+    },
+    {
+        "id": 24,
+        "query": "TEDDY!!! TOLONG AKUUU!!!\n(PECUT!)\nTOLOOOOONG!!!",
+        "ground_truth": "",
+        "suggested_label": "negative"
+    },
+    {
+        "id": 25,
+        "query": "aamiin",
+        "ground_truth": "",
+        "suggested_label": "positive"
+    },
+    {
+        "id": 26,
+        "query": "Nggak.\nUmurnya udah 75 thn, siap2 aja",
+        "ground_truth": "",
+        "suggested_label": "neutral"
+    },
+    {
+        "id": 27,
+        "query": "Habisi termul pki koruptor, judol, narkoba.. Bravo jendral",
+        "ground_truth": "",
+        "suggested_label": "negative"
+    },
+    {
+        "id": 28,
+        "query": "BPK Auditor harus kerja bener, Polri dan Jaksa harus bener . Saat ini terlihat dipusat sudah bagus kapolri dan kejagung dipusat. Tapi didaerah masih banyak permainan. ASN korup ASN biasa, Kabid, Kadis banyak yg korupsi banyak harta, korupsi buat umroh ber x x, aset mobil mewah banyak tapi ndak kemonitor. Kena kasus dipengadilan lolos karena jaksanya main2 sama hakim.\n\nTlg dicek kabid dishub,  pegawai disperindag  lama yg pindah kabid dijember ada oknum kabid lolos terus.",
+        "ground_truth": "",
+        "suggested_label": "negative"
+    },
+    {
+        "id": 29,
+        "query": "Benar kata gusdur",
+        "ground_truth": "",
+        "suggested_label": "positive"
+    },
+    {
+        "id": 30,
+        "query": "SAYA YAKIN KIM JOUNGNYA INDONESIA YAITU PRESIDEN PRABOWO ❤❤❤❤SIKAT KORUPTOR",
+        "ground_truth": "",
+        "suggested_label": "positive"
+    },
+    {
+        "id": 31,
+        "query": "Kok banyak hawa² Buzzer ya?.",
+        "ground_truth": "",
+        "suggested_label": "negative"
+    },
+    {
+        "id": 32,
+        "query": "Landasan utama pasal 33 -34...luar biasa pak Prabowo ❤👍👍👍",
+        "ground_truth": "",
+        "suggested_label": "positive"
+    },
+    {
+        "id": 33,
+        "query": "Harus lengser",
+        "ground_truth": "",
+        "suggested_label": "negative"
+    },
+    {
+        "id": 34,
+        "query": "Tolong periksa Juga Prabowo Subianto, Sri Mulyani, Sudaryono terkait korupsi 1,700 terliun",
+        "ground_truth": "",
+        "suggested_label": "negative"
+    },
+    {
+        "id": 35,
+        "query": "Itu harus pak Prabowo, saya udah pusing sama Jokowi",
+        "ground_truth": "",
+        "suggested_label": "negative"
+    },
+    {
+        "id": 36,
+        "query": "The Real Prabowo has come!",
+        "ground_truth": "",
+        "suggested_label": "positive"
+    },
+    {
+        "id": 37,
+        "query": "buktikan",
+        "ground_truth": "",
+        "suggested_label": "neutral"
+    },
+    {
+        "id": 38,
+        "query": "Biji 1",
+        "ground_truth": "",
+        "suggested_label": "neutral"
+    },
+    {
+        "id": 39,
+        "query": "Presiden ngomong doang aja bisanya, pamer duit sitaan korupsi tapi tersangkanya gak ada!! Persis kayak kata dia mau naikin gaji guru, eh tau nya guru di prank ditipu mentah mentah 😂",
+        "ground_truth": "",
+        "suggested_label": "negative"
+    },
+    {
+        "id": 40,
+        "query": "Saat senang seperti pasangan yg bulan madu,sekarang berantem karena kepentingan yg sudah tak sejalan,Penegakan hukum hari ini terasa politis yg belum tentu bisa dikatakan demi kepentingan Negara atau rakyat,butuh proses untuk mendapatkan kepercayaan bahwa ini betul betul demi kemaslahatan bangsa,sejarah akan membuktikan nantinya,saat ini saya masih sebagai penonton melihat masalah ini,karena politik itu kalau tidak saling rangkul ya saling mengkebiri",
+        "ground_truth": "",
+        "suggested_label": "negative"
+    },
+    {
+        "id": 41,
+        "query": "Bapak tukang parkir Indonesia.. Mulai jaman jooowi sampai jokowo tukangbparkir meraja lela, krn ggl dlm pembangunan ekonomi. Kuburan diparkirin, baksobdorongblewat saja diparkirin, warung sepi saja diparkirin, hancurjualan gara2 parkir  cuma istana negara ga diparkirin krn Bos kangbparkir disana",
+        "ground_truth": "",
+        "suggested_label": "negative"
+    },
+    {
+        "id": 42,
+        "query": "Mantap semoga indonesia  maju kedepan nya majuterus pak Prabowo",
+        "ground_truth": "",
+        "suggested_label": "positive"
+    },
+    {
+        "id": 43,
+        "query": "Persis zamannya pak suharto! Ngeri sekali! Tak sepaham langsung di....... 😂",
+        "ground_truth": "",
+        "suggested_label": "positive"
+    },
+    {
+        "id": 44,
+        "query": "Saya pikir anda jendral hebat yg berani membersikan negara ini dari tikut nyatanya anda cuman pecundang gila kekuasaan dan takut sama dinasti tikus di negara ini 😂",
+        "ground_truth": "",
+        "suggested_label": "negative"
+    },
+    {
+        "id": 45,
+        "query": "Mbg",
+        "ground_truth": "",
+        "suggested_label": "neutral"
+    },
+    {
+        "id": 46,
+        "query": "Siapapun presidennya pasti di hina\nApa lagi kebijakan saat ini yg ugal-ugalan",
+        "ground_truth": "",
+        "suggested_label": "negative"
+    },
+    {
+        "id": 47,
+        "query": "Ini termul pemecah belah..jgn kau memuterkan pkta",
+        "ground_truth": "",
+        "suggested_label": "negative"
+    },
+    {
+        "id": 48,
+        "query": "Paparkan saja kalau rasa ad temuan mu bro kallo ga ada data jadi fitnah",
+        "ground_truth": "",
+        "suggested_label": "negative"
+    },
+    {
+        "id": 49,
+        "query": "Omon2, tukar guling politik😂",
+        "ground_truth": "",
+        "suggested_label": "neutral"
+    },
+    {
+        "id": 50,
+        "query": "Saya dapat laporan 😂",
+        "ground_truth": "",
+        "suggested_label": "neutral"
+    },
+    {
+        "id": 51,
+        "query": "Presiden raja omon2",
+        "ground_truth": "",
+        "suggested_label": "negative"
+    },
+    {
+        "id": 52,
+        "query": "🤡🤡🤡🇮🇩👍l🤔😁😂😂🇳🇱",
+        "ground_truth": "",
+        "suggested_label": "neutral"
+    },
+    {
+        "id": 53,
+        "query": "Lah...Presiden itu \"BOSS\" sgt wajar bila dia sll minta laporan dari para pembantu2 nya.\nYg diurus Presiden itu 300 juta jiwa, 17 ribu pulau, 1,9 juta meter persegi luas daratan, jutaan mil luas lautan, ekonomi nasional, keamanan nasional, inflasi secara nasional, hubungan luar negeri dan lain lain !\nLu hrs paham ini !!!",
+        "ground_truth": "",
+        "suggested_label": "negative"
+    },
+    {
+        "id": 54,
+        "query": "​ @muhammadrezaarifin5553  masalah boss nya bloon. gampang di kebulin 😂",
+        "ground_truth": "",
+        "suggested_label": "negative"
+    },
+    {
+        "id": 55,
+        "query": "​ @uchihaimron3153 bukankah ente yg sering dikibulin ma video hoax ?",
+        "ground_truth": "",
+        "suggested_label": "negative"
+    },
+    {
+        "id": 56,
+        "query": "​ @uchihaimron3153 KLO kau pinter nyalon bupati boz minimal bisa berguna buat masyarakat diwilayahnya mu.",
+        "ground_truth": "",
+        "suggested_label": "positive"
+    },
+    {
+        "id": 57,
+        "query": "​ @Sugiono-z9p minimal kita ga ngebully Presiden, jadi rakyat itu bagaimana caranya kita membantu agar bangsa kita maju.\nJgn tanyakan apa yg bisa diberikan negara kepada kita, tapi tanyakan apa yang bisa kita berikan pada negara !!",
+        "ground_truth": "",
+        "suggested_label": "neutral"
+    }
+]

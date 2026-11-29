@@ -1,0 +1,18 @@
+
+Analisis sentimen komentar berikut dalam bahasa Indonesia.
+
+Klasifikasikan menjadi salah satu:
+- positive
+- negative
+- neutral
+
+Perhatikan makna keseluruhan komentar dan konteksnya.
+
+Berikan output JSON:
+{
+    "sentiment": "",
+    "reason": ""
+}
+
+Komentar:
+{query}

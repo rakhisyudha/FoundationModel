@@ -1,0 +1,25 @@
+
+Analisis sentimen komentar bahasa Indonesia.
+
+Berikut contoh klasifikasi:
+
+Komentar: "Saya sangat puas dengan kinerja ini."
+Sentimen: positive
+
+Komentar: "Kebijakan ini sangat mengecewakan."
+Sentimen: negative
+
+Komentar: "Hari ini pemerintah mengadakan rapat."
+Sentimen: neutral
+
+Klasifikasikan komentar berikut menjadi positive,
+negative, atau neutral.
+
+Berikan output JSON:
+{
+    "sentiment": "",
+    "reason": ""
+}
+
+Komentar:
+{query}

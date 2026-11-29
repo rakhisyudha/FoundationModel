@@ -1,0 +1,7 @@
+# Klien HTTP untuk berkomunikasi dengan server lokal Ollama.
+# Tidak perlu torch / transformers / CUDA karena inference dijalankan Ollama.
+requests>=2.31.0
+
+# Opsional untuk eksperimen lanjutan dan test
+# pytest>=8.0
+# python-dotenv>=1.0

@@ -1,0 +1,31 @@
+
+DATASET ANALYSIS
+Foundation Model Project - Week 2
+
+1. Dataset Source
+YouTube Comments
+
+2. Dataset Language
+Indonesian
+
+3. Dataset Statistics
+Total Comments: 57
+Average Text Length: 133.26
+Minimum Text Length: 3
+Maximum Text Length: 2618
+
+4. Predicted Sentiment Distribution
+suggested_label
+negative    28
+positive    19
+neutral     10
+
+5. Prompt Engineering
+- Zero-shot Prompt
+- Few-shot Prompt
+- Role-based Prompt
+
+6. Notes
+Suggested labels are generated automatically
+and require human verification before being used
+as ground truth.

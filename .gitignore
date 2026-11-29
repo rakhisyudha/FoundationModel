@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Secrets / environment
+.env
+*.key
+
+# Editor & OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Log sementara
+*.log

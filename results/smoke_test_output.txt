@@ -1,0 +1,39 @@
+﻿Host yang dipakai adalah http://127.0.0.1:11434
+Model yang dipakai adalah qwen2.5:3b
+Prompt yang dipakai adalah zero_shot.txt
+Query nomor 1 adalah Prabowo selama ini pura pura bodoh, aslinya sekarang muncul Γ¥ñ
+------------------------------------------------------------
+RESPONS MODEL
+{
+    "sentiment": "negative",
+    "reason": "Komentar tersebut mengandung unsur kebencian dan tidak positif terhadap Prabowo. Kata 'pura pura bodoh' menunjukkan sikap tidak menghargai atau tidak setuju dengan Prabowo. Sementara 'aslinya sekarang muncul Γ¥ñ' bisa diartikan sebagai penilaian negatif atau tidak setuju atas pernyataan sebelumnya, karena ditambah dengan simbol cinta yang biasanya menunjukkan keinginan untuk menutupi atau mengalihkan perhatian dari pernyataan sebelumnya."
+}
+------------------------------------------------------------
+SMOKE TEST BERHASIL karena model dimuat, input diterima, dan prompt diproses
+Respons berupa string JSON valid dan tidak ada error
+Host yang dipakai adalah http://127.0.0.1:11434
+Model yang dipakai adalah qwen2.5:3b
+Prompt yang dipakai adalah few_shot.txt
+Query nomor 2 adalah Kami semua menunggu gebrakan Bapak, semoga Tuhan memberikan kesehatan dan taufiknya
+------------------------------------------------------------
+RESPONS MODEL
+{
+    "sentiment": "positive",
+    "reason": "Komentar tersebut mengandung harapan positif dan doa yang baik, menggunakan kata-kata seperti 'menunggu gebrakan', 'semoga', dan 'memberikan kesehatan dan taufiknya'. Ini menunjukkan harapan positif dan tidak ada kata-kata negatif yang signifikan."
+}
+------------------------------------------------------------
+SMOKE TEST BERHASIL karena model dimuat, input diterima, dan prompt diproses
+Respons berupa string JSON valid dan tidak ada error
+Host yang dipakai adalah http://127.0.0.1:11434
+Model yang dipakai adalah qwen2.5:3b
+Prompt yang dipakai adalah role_based.txt
+Query nomor 3 adalah Sudah 4 kali saya milih pak Prabowo, semoga pak Prabowo bisa menjadikan Indonesia makmur sejahtera negara bisa maju.
+------------------------------------------------------------
+RESPONS MODEL
+{
+    "sentiment": "positive",
+    "reason": "Komentar tersebut menunjukkan dukungan dan harapan positif terhadap Prabowo Subianto. Pengguna mengatakan bahwa mereka telah memilih Prabowo empat kali dan berharap dia dapat membuat Indonesia makmur dan maju."
+}
+------------------------------------------------------------
+SMOKE TEST BERHASIL karena model dimuat, input diterima, dan prompt diproses
+Respons berupa string JSON valid dan tidak ada error
