@@ -1,0 +1,58 @@
+id,reference_label,annotation_note
+1,positive,Dukungan tersirat dan emoji hati; frasa pura-pura bodoh berarti menganggapnya cerdas.
+2,positive,Dukungan dan doa kesehatan.
+3,positive,Dukungan dan harapan positif.
+4,positive,Dukungan dominan kepada Prabowo meski memuat kemarahan kepada target lain.
+5,positive,Penilaian ikhlas memimpin dan dukungan pemberantasan korupsi.
+6,positive,Apresiasi kepada presiden.
+7,positive,Apresiasi kepada presiden.
+8,neutral,Maksud dan target harapan tidak cukup jelas tanpa konteks.
+9,negative,Kritik terhadap pejabat.
+10,positive,Dukungan dan emoji hati.
+11,neutral,Judul atau pernyataan informatif tanpa evaluasi.
+12,negative,Kritik kondisi ekonomi dan tuntutan terhadap presiden.
+13,positive,Apresiasi dan dukungan dominan meskipun komentar panjang.
+14,positive,Dukungan agar tetap menjadi presiden.
+15,neutral,Perintah singkat tanpa target dan konteks yang cukup.
+16,negative,Kritik terhadap pemerintah.
+17,neutral,Saran kebijakan tanpa penilaian positif atau negatif yang eksplisit.
+18,positive,Penilaian positif singkat meskipun target tidak disebutkan.
+19,neutral,Pernyataan tentang kode tanpa evaluasi yang jelas.
+20,positive,Doa dan dukungan kepada presiden.
+21,positive,Pertanyaan retoris yang menolak tuduhan bodoh.
+22,positive,Pembelaan terhadap kemampuan Prabowo meski menghina lawan bicara.
+23,negative,Tuduhan korupsi dan keterlibatan tokoh.
+24,negative,Ejekan dan konotasi kekerasan.
+25,neutral,Persetujuan singkat tanpa konteks doa yang disetujui.
+26,negative,Penolakan dan komentar meremehkan usia.
+27,positive,Apresiasi Bravo jenderal meski memuat bahasa agresif kepada target lain.
+28,negative,Kritik korupsi dan penegakan hukum.
+29,positive,Persetujuan terhadap pernyataan Gus Dur.
+30,positive,Dukungan dan emoji hati.
+31,negative,Tuduhan keberadaan buzzer.
+32,positive,Apresiasi dan emoji dukungan.
+33,negative,Tuntutan pelengseran.
+34,negative,Tuduhan korupsi dan permintaan pemeriksaan.
+35,negative,Keluhan dominan meski ada dukungan kepada Prabowo.
+36,positive,Sambutan positif.
+37,neutral,Tuntutan singkat tanpa objek yang jelas.
+38,neutral,Tidak ada makna sentimen yang dapat ditentukan.
+39,negative,Kritik dan tuduhan penipuan.
+40,negative,Kritik politisasi hukum dan kekecewaan.
+41,negative,Kritik dan keluhan ekonomi.
+42,positive,Apresiasi dan harapan kemajuan.
+43,negative,Ketakutan dan ketidaksetujuan terhadap perbandingan dengan masa Suharto.
+44,negative,Hinaan dan kekecewaan.
+45,neutral,Singkatan tanpa penilaian eksplisit.
+46,negative,Kritik terhadap kebijakan.
+47,negative,Tuduhan memecah belah dan memutarbalikkan fakta.
+48,negative,Tuduhan fitnah dan nada konfrontatif.
+49,negative,Kritik terhadap janji dan transaksi politik.
+50,neutral,Pernyataan singkat yang target dan maksudnya tidak jelas.
+51,negative,Kritik kepada presiden.
+52,negative,Emoji badut dan tertawaan menunjukkan ejekan.
+53,positive,Pembelaan terhadap kewajaran presiden meminta laporan.
+54,negative,Hinaan kepada pemimpin.
+55,negative,Ejekan kepada lawan bicara.
+56,negative,Sindiran terhadap kemampuan lawan bicara.
+57,positive,Ajakan tidak membully dan berkontribusi untuk bangsa.

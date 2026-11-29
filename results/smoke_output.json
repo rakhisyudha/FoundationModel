@@ -1,0 +1,77 @@
+{
+  "metadata": {
+    "model": "qwen2.5:3b",
+    "parameters": {
+      "temperature": 0.2,
+      "top_k": 40,
+      "top_p": 0.9,
+      "max_new_tokens": 256
+    },
+    "dataset": "input.json",
+    "num_comments": 1,
+    "prompt_types": [
+      "zero_shot",
+      "few_shot",
+      "role_based"
+    ],
+    "total_records": 3,
+    "generated_at": "2026-11-29T22:19:49",
+    "note": "suggested_label bukan ground truth dan belum diverifikasi manusia."
+  },
+  "results": [
+    {
+      "id": 1,
+      "prompt_type": "zero_shot",
+      "query": "Prabowo selama ini pura pura bodoh, aslinya sekarang muncul ❤",
+      "response": "{\n    \"sentiment\": \"negative\",\n    \"reason\": \"Komentar ini mengandung unsur negatif dengan mengkritik Prabowo sebagai 'pura-pura bodoh'. Pemberian simbol ❤ pada akhir komentar juga bisa diinterpretasikan sebagai menggambarkan Prabowo sebagai 'sekarang muncul', yang bisa diartikan sebagai tidak relevan atau tidak penting. Ini menunjukkan kekecewaan atau kekecewaan terhadap Prabowo.\"\n}",
+      "sentiment": "negative",
+      "reason": "Komentar ini mengandung unsur negatif dengan mengkritik Prabowo sebagai 'pura-pura bodoh'. Pemberian simbol ❤ pada akhir komentar juga bisa diinterpretasikan sebagai menggambarkan Prabowo sebagai 'sekarang muncul', yang bisa diartikan sebagai tidak relevan atau tidak penting. Ini menunjukkan kekecewaan atau kekecewaan terhadap Prabowo.",
+      "status": "ok",
+      "error": "",
+      "latency_sec": 2.037,
+      "suggested_label": "positive",
+      "model": "qwen2.5:3b",
+      "temperature": 0.2,
+      "top_k": 40,
+      "top_p": 0.9,
+      "max_new_tokens": 256,
+      "timestamp": "2026-11-29T22:19:43"
+    },
+    {
+      "id": 1,
+      "prompt_type": "few_shot",
+      "query": "Prabowo selama ini pura pura bodoh, aslinya sekarang muncul ❤",
+      "response": "{\n    \"sentiment\": \"negative\",\n    \"reason\": \"Komentar mengandung unsur kritik dan kecewa terhadap Prabowo, ditandai dengan kata 'pura pura bodoh' dan simbol '❤' yang sering digunakan untuk menunjukkan kegembiraan atau dukungan, tetapi dalam konteks ini, bisa diartikan sebagai kekecewaan terhadap pernyataan tersebut.\"\n}",
+      "sentiment": "negative",
+      "reason": "Komentar mengandung unsur kritik dan kecewa terhadap Prabowo, ditandai dengan kata 'pura pura bodoh' dan simbol '❤' yang sering digunakan untuk menunjukkan kegembiraan atau dukungan, tetapi dalam konteks ini, bisa diartikan sebagai kekecewaan terhadap pernyataan tersebut.",
+      "status": "ok",
+      "error": "",
+      "latency_sec": 2.001,
+      "suggested_label": "positive",
+      "model": "qwen2.5:3b",
+      "temperature": 0.2,
+      "top_k": 40,
+      "top_p": 0.9,
+      "max_new_tokens": 256,
+      "timestamp": "2026-11-29T22:19:45"
+    },
+    {
+      "id": 1,
+      "prompt_type": "role_based",
+      "query": "Prabowo selama ini pura pura bodoh, aslinya sekarang muncul ❤",
+      "response": "{\n    \"sentiment\": \"positive\",\n    \"reason\": \"Perkatahan '❤' menunjukkan dukungan dan apresiasi terhadap pernyataan bahwa Prabowo sekarang menunjukkan kecerdasan yang sebenarnya, menggantikan citra sebelumnya yang dianggap 'pura-pura bodoh'. Ini menunjukkan dukungan dan kepuasan terhadap perubahan citra Prabowo.\"\n}",
+      "sentiment": "positive",
+      "reason": "Perkatahan '❤' menunjukkan dukungan dan apresiasi terhadap pernyataan bahwa Prabowo sekarang menunjukkan kecerdasan yang sebenarnya, menggantikan citra sebelumnya yang dianggap 'pura-pura bodoh'. Ini menunjukkan dukungan dan kepuasan terhadap perubahan citra Prabowo.",
+      "status": "ok",
+      "error": "",
+      "latency_sec": 2.114,
+      "suggested_label": "positive",
+      "model": "qwen2.5:3b",
+      "temperature": 0.2,
+      "top_k": 40,
+      "top_p": 0.9,
+      "max_new_tokens": 256,
+      "timestamp": "2026-11-29T22:19:47"
+    }
+  ]
+}
