@@ -1,4 +1,4 @@
-# Kontrak Integrasi model.py ke run_experiment.py dari Anggota Nomor 3
+# Kontrak Integrasi model.py ke run_experiment.py
 
 ## Cara import
 
